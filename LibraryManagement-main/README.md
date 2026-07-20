@@ -45,7 +45,7 @@ The application creates the local H2 database files automatically in the project
 When you run the app from this folder:
 
 ```text
-C:\Users\rajat\Downloads\Digital-Library-Management-System
+C:\Users\chiraag\Downloads\Digital-Library-Management-System
 ```
 
 open the database with these H2 settings:
@@ -66,6 +66,4 @@ Leave the password blank. The records are stored in `library.mv.db` in the same 
 
 
 ##
-cd "c:\Users\chira\CODES\Java\LibraryManagement-main\LibraryManagement-main"
-javac -d out src\main\java\library\*.java
-java -cp "out;lib\h2.jar" library.LibraryApp
+
